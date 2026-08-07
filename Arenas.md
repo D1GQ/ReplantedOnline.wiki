@@ -261,7 +261,7 @@
 
 ---
 
-## Arena Mechanics
+# Arena Mechanics
 
 ### Zombie Spawn Types
 
