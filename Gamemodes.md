@@ -45,7 +45,7 @@ Random mode generates a completely random loadout for both players. Each match i
 **Dependency System:**
 The random generator ensures plants have answers to zombies:
 
-| If Zombie or Plants Has... | Plant May Receive... |
+| If Zombies or Plants Has... | Plant May Receive... |
 |------------------|---------------------|
 | Any nocturnal plant | Coffee Bean |
 | Zomboni | Spikeweed, Squash, or Jalapeno |
