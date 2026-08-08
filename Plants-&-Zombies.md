@@ -26,6 +26,7 @@
 | Spikeweed | 100 | 7.5s | 2.5s |
 | Torchwood | 125 | 7.5s | 2.5s |
 | Tallnut | 125 | 30s | 30s |
+| Seashroom | 0 | 50s | 25s |
 | Plantern | 25 | 30s | 15s |
 | Cactus | 100 | 7.5s | 2.5s |
 | Blover | 100 | 7.5s | 3.75s |
