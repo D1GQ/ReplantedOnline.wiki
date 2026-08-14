@@ -41,6 +41,7 @@
 | Garlic | 75 | 7.5s | 2.5s |
 | Umbrella | 100 | 7.5s | 2.5s |
 | Melonpult | 300 | 15s | 5s |
+| Twinsunflower | 125 | 45s | 25s |
 
 ## Zombies
 
@@ -51,6 +52,7 @@
 | Imp | 25 | 15s | 10s | 270 | 0 |
 | TrashCan | 50 | 30s | 30s | 270 | 800 |
 | Newspaper | 50 | 15s | 5s | 340 | 180 |
+| BackupDancer | 75 | 30s | 15s | 270 | 0 |
 | TrafficCone | 75 | 30s | 10s | 270 | 360 |
 | Snorkel | 100 | 25s | 12s | 270 | 0 |
 | ScreenDoor | 100 | 15s | 15s | 270 | 1500 |
