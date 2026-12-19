@@ -1,52 +1,49 @@
-# Quickplay Gamemode
+# Gamemodes
+
+| Mode | Seed selection | Loadout |
+| --- | --- | --- |
+| [Quickplay](#quickplay) | None | Preset, based on the arena |
+| [Custom](#custom) | Both players, zombie player first | Chosen by each player |
+| [Random](#random) | None | Randomly generated for both players |
+
+## Quickplay
 
 Quickplay is the fastest way to jump into a match. Players are given a preset selection of plants and zombies based on the current arena.
 
-**How It Works:**
 - Skips the seed selection phase entirely
-- Players are immediately placed into gameplay
-- Seed packets are automatically assigned based on the arena's Quick Play seed types
+- Players are placed into gameplay immediately
+- Seed packets are assigned automatically from the arena's Quick Play seed types
 
----
-
-# Custom Gamemode
+## Custom
 
 Custom mode gives players full control over their seed packets. Both players build their own loadouts before the match begins.
 
-**How It Works:**
 - Players enter a seed selection phase before gameplay
-- Zombie player selects their seed packets first
-- Plant player selects their seed packets second
+- The zombie player selects their seed packets first
+- The plant player selects their seed packets second
 
-**Turn Order:**
-- Zombie player always has first pick
-- This gives the zombie player a strategic advantage in counter-picking
+> [!NOTE]
+> The zombie player always picks first, which gives them a strategic advantage in counter-picking.
 
----
-
-# Random Gamemode
+## Random
 
 Random mode generates a completely random loadout for both players. Each match is unique, and players must adapt to whatever seed packets they receive.
 
-**How It Works:**
 - Both players receive randomly selected seed packets
-- Opponent's seed packets are hidden until the match starts and the seed is used
+- The opponent's seed packets are hidden until the match starts and the seed is used
 
-**Seed Selection Logic:**
+### Seed selection
 
-**Zombie Seeds:**
-- Randomly selected from all available zombie types
-- Must meet arena requirements and recommendations
+**Zombie seeds** are randomly selected from all available zombie types and must meet the arena's requirements and recommendations.
 
-**Plant Seeds:**
-- Generated based on the zombie seeds selected
-- Dependency system ensures counter-play options
+**Plant seeds** are generated based on the selected zombie seeds. A dependency system ensures the plant player always has counter-play options.
 
-**Dependency System:**
-The random generator ensures plants have answers to zombies:
+### Dependency system
 
-| If Zombies or Plants Has... | Plant May Receive... |
-|------------------|---------------------|
+If the zombie or plant loadout contains any of the following, the plant player may receive the listed seeds.
+
+| If the loadout has | Plant may receive |
+| --- | --- |
 | Any nocturnal plant | Coffee Bean |
 | Zomboni | Spikeweed, Squash, or Jalapeno |
 | Gargantuar | Cherry Bomb, Jalapeno, Squash, or Tangle Kelp |
@@ -57,6 +54,6 @@ The random generator ensures plants have answers to zombies:
 | Digger Zombie | Split Pea or Starfruit |
 | Snorkel or Dolphin Rider | Tangle Kelp |
 
-**Hidden Seed Packets:**
-- Opponent's seed packets appear as hidden/question marks
-- Revealed when it is used for the first time
+### Hidden seed packets
+
+The opponent's seed packets appear as hidden (question marks) and are revealed the first time they are used.
