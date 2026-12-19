@@ -1,11 +1,30 @@
-# Zombie Additions
+# Changelog
+
+## Zombie Additions
+
 ### Yeti Zombie
-The Yeti Zombie is a passive zombie that can become enraged if it takes enough damage. When passive, it will walk halfway toward the house, then wander away. While enraged, the Yeti will rush toward the house, becoming faster the lower its health is.
 
-# Zombie Reworks
+A passive zombie that becomes enraged if it takes enough damage.
+
+| State | Behavior |
+| --- | --- |
+| **Passive** | Walks halfway toward the house, then wanders away. |
+| **Enraged** | Rushes the house, getting faster the lower its health is. |
+
+## Zombie Reworks
+
 ### Gargantuar
-Whenever the Gargantuar is at half health and ready to throw the imp, if he is too close to the house, the imp will jump out instead with IZombie stats.
 
-# Plant Reworks
+When the Gargantuar is at half health and ready to throw its imp, the behavior now depends on its position:
+
+- **Far from the house:** throws the imp as usual.
+- **Too close to the house:** the imp jumps out instead, using IZombie stats.
+
+## Plant Reworks
+
 ### Cactus
-Spikes now pierce up to 3 zombies, dealing less damage with each zombie hit. Obstacles and beefy zombies block piercing, so zombies behind them can't be hit.
+
+Spikes now pierce up to 3 zombies, dealing less damage with each zombie hit.
+
+> [!NOTE]
+> Obstacles and beefy zombies block piercing, so zombies behind them can't be hit.
